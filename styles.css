@@ -1,0 +1,246 @@
+* {
+    box-sizing: border-box;
+}
+
+/* ESTILO GENERAL */
+body {
+    margin: 0;
+    background:
+        repeating-linear-gradient(
+            135deg,
+            #e8e8e8,
+            #ff6d6d 20px,
+            #dedede 20px,
+            #dedede 40px
+        );
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    color: #222;
+    border-left: 18px solid #004d98;
+    border-right: 18px solid #a50044;
+}
+
+/* CABECERA */
+header {
+    background: linear-gradient(90deg, #004d98, #a50044);
+    color: white;
+    padding: 25px;
+    border-bottom: 5px solid #edbb00;
+}
+
+.escudo {
+    width: 100px;
+}
+
+/* NAVEGACIÓN */
+nav {
+    background: #a50044;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #edbb00;
+}
+
+/* TÍTULOS */
+h2 {
+    color: #000000;
+    font-size: 26px;
+    margin: 25px;
+}
+
+.apartado h3,
+body > section h3 {
+    font-size: 22px;
+    color: #a50044;
+    text-align: center;
+}
+
+/* CONTENIDO */
+.contenido {
+    width: 92%;
+    max-width: 1150px;
+    margin: 25px auto;
+    padding: 10px;
+}
+
+/* APARTADOS */
+.apartado,
+body > section {
+    width: 90%;
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 22px 30px;
+    background-color: white;
+    border-left: 5px solid #004d98;
+    border-right: 5px solid #a50044;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.apartado p,
+body > section p {
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* GALERÍA */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 950px;
+    margin: auto;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* JUGADORES */
+.jugador {
+    background: linear-gradient(135deg, #004d98, #a50044);
+    padding: 12px;
+    width: 100%;
+    border: 2px solid #edbb00;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.jugador:hover {
+    transform: translateY(-5px);
+}
+
+.jugador a {
+    display: block;
+    width: 100%;
+}
+
+.jugador img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center top;
+    cursor: pointer;
+    border: 2px solid white;
+}
+
+.jugador img:hover {
+    opacity: 0.8;
+}
+
+.jugador h3 {
+    color: white;
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+/* LISTAS */
+ul li {
+    list-style: none;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background: linear-gradient(90deg, #004d98, #a50044);
+    color: white;
+    padding: 18px;
+    border-top: 4px solid #edbb00;
+}
+
+/* TABLETS */
+@media screen and (max-width: 900px) {
+
+    .contenido {
+        width: 95%;
+    }
+
+    .apartado,
+    body > section {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* MÓVILES */
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 16px;
+        border-left: 6px solid #004d98;
+        border-right: 6px solid #a50044;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    .escudo {
+        width: 80px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .apartado,
+    body > section {
+        width: 96%;
+        padding: 15px;
+    }
+
+    .apartado p,
+    body > section p {
+        font-size: 16px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+    }
+
+}
+
+/* MÓVILES PEQUEÑOS */
+@media screen and (max-width: 400px) {
+
+    .jugador h3 {
+        font-size: 17px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+}
